@@ -1,1 +1,2 @@
-
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [ZCTA](ZCTA.html) | [Kilauea](kilauea.html) | [Vermont](vermont.html) | [Urban](urban.html)
+My name is Daniel Oakes and I am studying emergency management and homeland security and seeking a bachelor's degree in that major. I am currently studying geography, phycology, and homeland security at Moreno Valley College and thesen classes will all assist me in getting closer to my bachelor's degree. I am interested in a career in law enforcement as a police officer. I became interested in this career because my older brother is an officer and he set me upo on a ride along and after that I knew I wanted to pursue that career. I can be reached at doakes1@student.rccd.edu. 
